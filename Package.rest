@@ -1,5 +1,7 @@
 A package corresponds to one mod archive. It includes a download URL for the mod, author information, and options to tell MW Installer how the archive should be installed.
 
+Packages are simple text files. By convention they should end with a .json extension.
+
 Properties
 --------------------------------------------------------
 
@@ -24,7 +26,7 @@ Properties
 ``specialExtract`` OPTIONAL
     A linked list of strings. The keys correspond to files in the archive (starting from the archive root), while the values are where they will be extracted inside the player's Morrowind folder. Case-insensitive.
 
-Example
+Example: mage_robes.json
 --------------------------------------------------------
 
 ```
