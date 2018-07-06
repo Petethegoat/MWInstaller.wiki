@@ -1,6 +1,3 @@
-Package List
-========================================================
-
 A package list is a collection of packages. It is also marked up with a name, curator, description, and the last update time.
 
 Properties
