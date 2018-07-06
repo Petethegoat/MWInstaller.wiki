@@ -1,5 +1,7 @@
 A package list is a collection of packages. It is also marked up with a name, curator, description, and the last update time.
 
+It is a simple text file which ends with a .json extension.
+
 Properties
 --------------------------------------------------------
 
@@ -18,7 +20,7 @@ Properties
 ``packages``
     An array of URLs that point to your packages.
 
-Example
+Example: Example_Modpack.json
 --------------------------------------------------------
 
 ```
