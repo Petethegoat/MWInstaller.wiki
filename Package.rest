@@ -31,7 +31,7 @@ Example
 {
     "name": "Mage Robes",
     "author": "Melchior Dahrk",
-    "fileURL": "E:/Documents/Downloads/2018/MG_Robes-45739-1-22.7z",
+    "fileURL": "https://api.nexusmods.com/v1/games/morrowind/mods/45739/1000010943",
     "directoryBlacklist":
     [
         "Patches",
