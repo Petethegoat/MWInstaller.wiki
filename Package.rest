@@ -41,8 +41,7 @@ Example: mage_robes.json
     ],
     "specialExtract":
     {
-        "Patches/Vanilla-Style Robe Enchantments/Mage Robes_Weak.ESP": "Data Files/Mage Robes_Weak.ESP",
-        "Patches/Alternate Arch-Mage Robe Textures/Textures": "Data Files/Textures"
+        "Patches/Vanilla-Style Robe Enchantments/Mage Robes_Weak.ESP": "Data Files/Mage Robes_Weak.ESP"
     }
 }
 ```
